@@ -46,7 +46,10 @@ def headings(text: str) -> set[str]:
 def validate(root: Path) -> tuple[int, int]:
     root = root.resolve()
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-    if manifest.get("package_version") != "0.23.1+public.1":
+    version = "0.23.4"
+    if (manifest.get("semantic_version") != version
+            or manifest.get("public_projection") != 1
+            or manifest.get("package_version") != f"{version}+public.1"):
         raise ValueError("unexpected package version")
     files = manifest.get("files")
     if not isinstance(files, dict) or set(files) != RUNTIME | SUPPORT:
@@ -69,10 +72,14 @@ def validate(root: Path) -> tuple[int, int]:
     front = texts["SKILL.md"]
     if not front.startswith("---\nname: reasoning-strength-routing\n") or not re.search(r"^---$", front[4:], re.M):
         raise ValueError("invalid Skill frontmatter")
-    if "Current semantic version: `0.23.1`." not in front:
+    if f"Current semantic version: `{version}`." not in front:
         raise ValueError("semantic version mismatch")
     if hashlib.sha256((root / "LICENSE").read_bytes()).hexdigest() != LICENSE_SHA256:
         raise ValueError("standard Apache-2.0 license bytes changed")
+    if manifest["package_version"] not in texts["README.md"]:
+        raise ValueError("README package version mismatch")
+    if f"semantic version {version}," not in texts["NOTICE"] or "public projection 1," not in texts["NOTICE"]:
+        raise ValueError("NOTICE version mismatch")
     if "Copyright 2026 Sean Liu" not in texts["NOTICE"]:
         raise ValueError("NOTICE attribution missing")
     links = 0

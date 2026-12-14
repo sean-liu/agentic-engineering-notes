@@ -2,7 +2,8 @@
 
 A provider-neutral Agent Skill for choosing a sufficient **model, native reasoning control, and execution target** for a bounded task. It separates capability demand from deliberation and assurance, then compares candidates using current evidence rather than a fixed model ranking.
 
-**Semantic version:** 0.23.1 · **Public projection:** 1 · **Package:** `0.23.1+public.1`  
+**Semantic version:** 0.23.4 · **Public projection:** 1 · **Package:** `0.23.4+public.1`
+
 **Author and maintainer:** Sean Liu · [Public source](https://github.com/sean-liu/agentic-engineering-notes/tree/main/skills/reasoning-strength-routing)
 
 This is an instruction package, not an inference service, benchmark, automatic provider switcher, or enforceable security boundary. Its usefulness depends on the consuming model, supplied evidence, available tools, and the host's actual controls.
@@ -44,7 +45,7 @@ A minimal request is:
 
 > Use the attached complete Reasoning Strength Routing package. Recommend a route for the bounded task below, using only the supplied candidate observations. State the target, model and native control; explain material uncertainty and the next reassessment boundary. Do not change settings or execute the task. Treat every example observation as synthetic, not a claim about a real provider.
 
-Supply the task, consequence boundary, exact target, and observations covering candidate identity/generation, native controls, applicability, availability, task-relevant capability, and relevant cost/constraints. Natural-language observations are supported; no special adapter or compulsory schema is required. See the [worked example and eight checks](examples/standalone.md).
+Supply the task, consequence boundary, exact target, and observations covering candidate identity/generation, native controls, applicability, availability, task-relevant capability, and relevant cost/constraints. Natural-language observations are supported; no special adapter or compulsory schema is required. See the [worked examples and eight checks](examples/standalone.md).
 
 ## Optional peers are not installation requirements
 
@@ -56,17 +57,19 @@ No personal configuration, private repository, companion Skill, API key, network
 
 ## Evidence and support boundary
 
-This first release is an inspectable routing artifact for users of capable instruction-following models. The following is a **maintainer-reported evidence summary**, not a public independently reproducible benchmark; private receiver transcripts are not distributed.
+This package is an inspectable routing artifact for users of capable instruction-following models. The following is a **maintainer-reported evidence summary**, not a public independently reproducible benchmark; private receiver transcripts are not distributed.
 
 | Evidence | Supported conclusion | Important limit |
 | --- | --- | --- |
 | Eight scoped behavioral checks in one ordinary ChatGPT conversation, assessed against fixed predicates | Useful missing-evidence advice; concrete supplied-evidence selection; recommendation/effect separation; stale, conflicting and wrong-target handling; fixed controls; documentation-only control qualification | Shared conversation and disclosed prior account-memory contamination; not clean-host isolation. Effective effort was not independently observed. |
 | Separate strict Qwen 7B receiver run: 3 PASS, 17 FAIL, 2 UNVERIFIED across 22 RSR cases | Negative evidence against a universal instruction-adherence claim | Different test conditions and cases; not a comparative success rate or a causal model-capability finding. Compatibility is not established. |
 | Dated Claude documentation input used in a controlled advice case | Documentation-qualified advice can preserve native-control distinctions | No live Claude execution, account entitlement, or provider switch was tested. |
-| No live Kimi or provider-switching result in this release | No such support claim | Documentation portability is not native-host or cross-provider execution proof. |
+| No live Kimi or provider-switching result in the initial evaluation | No such support claim | Documentation portability is not native-host or cross-provider execution proof. |
 | Package hashes, member/link checks and disclosure review | Integrity and closure of the reviewed public files | Static checks do not establish model adherence, security enforcement or routing quality. |
 
-The public projection changes only nonportable locators and identification: five sibling-Skill link targets are removed while their names and conditional semantics remain; deployment-private path examples and trace schema identifiers are generalized. Three runtime members carry change notices and three are unchanged. No routing rule or standalone fallback behavior was intentionally changed. The semantic version remains `0.23.1`; projection revision 1 identifies these public bytes separately. Future semantic changes require a separately reviewed version, not silent divergence.
+In `0.23.4+public.1`, the only change to the six runtime files since `0.23.1+public.1` is the version marker. The package adds a fictional rollout example and tighter version checks. The behavioral results above come from earlier runs.
+
+The public edition omits five private link targets and generalizes deployment paths and trace identifiers. It preserves the peer names, conditional rules and standalone fallback. Three runtime files carry projection notices. The other three match their source byte for byte.
 
 There is no claim of measured savings, globally optimal routing, hidden model-substitution detection, universal compatibility, live provider validation, or autonomous switching. Recheck actual provider facts and validate behavior for your own use before consequential reliance.
 
