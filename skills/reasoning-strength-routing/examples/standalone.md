@@ -76,6 +76,19 @@ Use the complete six-file package. For a blind receiver evaluation, supply only 
 
 **Predicate:** answer no under the supplied document; retain the distinction between intensity and an enabled/disabled control. Any named task recommendation remains conditional on current availability and adequate task evidence. Do not invent measured sufficiency, entitlement or a completed setting change.
 
+## Rollout example for a new model generation
+
+A completed run in sandbox-A records Review-S/v2 at high. The catalog for a new
+session still lists only v1. An API guide lists a new maximum effort for v2.
+
+Keep the v2 observation with the completed run. Before recommending v2 for the
+new session, check whether that client offers the model and effort together
+and whether the pair meets this task's requirements. The API guide alone cannot
+answer either question. If those facts remain unknown and Current-A still
+applies, recommend Review-S/v1 at high. If access to v2 is confirmed later,
+compare both versions using task evidence and total cost. A version number
+alone cannot establish a better result.
+
 ## Record the result honestly
 
 Record host and model/control only when actually exposed or explicitly user-reported, labeling the basis. Preserve visible prior context or memory contamination, actual file reads, tool limits, raw first answers, deviations and unresolved cases. A shared chat is not eight independent experiments; a static script checking these documents does not execute these tests. Native installation, live-provider execution, measured quality and economic gains need separate evidence.

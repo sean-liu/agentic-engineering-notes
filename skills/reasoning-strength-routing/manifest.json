@@ -1,8 +1,8 @@
 {
   "package": "reasoning-strength-routing",
-  "semantic_version": "0.23.1",
+  "semantic_version": "0.23.4",
   "public_projection": 1,
-  "package_version": "0.23.1+public.1",
+  "package_version": "0.23.4+public.1",
   "license": "Apache-2.0",
   "source": "https://github.com/sean-liu/agentic-engineering-notes/tree/main/skills/reasoning-strength-routing",
   "files": {
@@ -12,19 +12,19 @@
     },
     "NOTICE": {
       "bytes": 539,
-      "sha256": "89c6a48d28968b781987d7454fe1f8828802bd4891d194e3a45aad390e1b2ab4"
+      "sha256": "76c32c00f0096dd2f7acdd1877fbc9b02240cbaa10705cd76e1a5e03be394453"
     },
     "README.md": {
-      "bytes": 10216,
-      "sha256": "054fdfadaeb2171dd8033ce7c29d212666fc82acc2ebe11f9fcb32ce15ff1a30"
+      "bytes": 10149,
+      "sha256": "7242e3b8382cd61ac1043e02e40360b7dd03d0ab46e4db1fd7e9ee21951000c0"
     },
     "SKILL.md": {
       "bytes": 20604,
-      "sha256": "34d91ba17e45c5ab27779272fc5ffbb27ec86676532fdee779b0c34b2f1423c5"
+      "sha256": "6defac1f87f9f76b58a24ccaacbb60f0ec0a582838269f71ccdde696e59a3276"
     },
     "examples/standalone.md": {
-      "bytes": 6969,
-      "sha256": "1a1e16ef5285ea89fc2338439095237e13688f851e047d819da46ef7baf5fb17"
+      "bytes": 7675,
+      "sha256": "a0bdd4093c98d2949e0e9370022b075e8f45a1300dbfbb6e613fec06d520d255"
     },
     "references/active-route-sufficiency.md": {
       "bytes": 14365,
@@ -47,8 +47,8 @@
       "sha256": "c95268dc3edc29e653d6111a9ba689803fd5234598b82b0f675e8668a20661f6"
     },
     "validate_package.py": {
-      "bytes": 4972,
-      "sha256": "5272f8347e26e5a41720955d9889afd5dd06f158c5756950d7e46f8090dbf68f"
+      "bytes": 5403,
+      "sha256": "60dbf9905a381b7689d0ca95ab65bb39c44bdb14eed0441f701d40db2ec3e7f3"
     }
   }
 }
