@@ -4,7 +4,7 @@ Public field notes from hands-on experiments with coding agents, reusable agent 
 
 ## Reusable skills
 
-- [Reasoning Strength Routing](skills/reasoning-strength-routing/README.md) — semantic version 0.23.4, public projection 1. A provider-neutral routing instruction package with offline examples, explicit evidence limits and package-integrity checks. Apache-2.0 applies only to its package directory; it does not relicense the articles or unrelated repository material.
+- [Reasoning Strength Routing](skills/reasoning-strength-routing/README.md) — semantic version 0.23.5, public projection 1. A provider-neutral routing instruction package with offline examples, explicit evidence limits and package-integrity checks. Apache-2.0 applies only to its package directory; it does not relicense the articles or unrelated repository material.
 
 ## Published notes
 

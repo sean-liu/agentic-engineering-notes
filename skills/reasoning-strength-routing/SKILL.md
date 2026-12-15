@@ -36,7 +36,7 @@ Portable semantic need is not a provider label, price or remembered authoring ro
 
 ## Skill version
 
-Current semantic version: `0.23.4`.
+Current semantic version: `0.23.5`.
 
 Optional provider examples require the selected dated input and its provenance. The
 core routing operation uses current target-qualified evidence and does not require
