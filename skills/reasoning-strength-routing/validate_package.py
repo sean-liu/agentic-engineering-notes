@@ -46,7 +46,7 @@ def headings(text: str) -> set[str]:
 def validate(root: Path) -> tuple[int, int]:
     root = root.resolve()
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-    version = "0.23.4"
+    version = "0.23.5"
     if (manifest.get("semantic_version") != version
             or manifest.get("public_projection") != 1
             or manifest.get("package_version") != f"{version}+public.1"):

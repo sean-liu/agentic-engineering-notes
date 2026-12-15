@@ -2,7 +2,7 @@
 
 A provider-neutral Agent Skill for choosing a sufficient **model, native reasoning control, and execution target** for a bounded task. It separates capability demand from deliberation and assurance, then compares candidates using current evidence rather than a fixed model ranking.
 
-**Semantic version:** 0.23.4 · **Public projection:** 1 · **Package:** `0.23.4+public.1`
+**Semantic version:** 0.23.5 · **Public projection:** 1 · **Package:** `0.23.5+public.1`
 
 **Author and maintainer:** Sean Liu · [Public source](https://github.com/sean-liu/agentic-engineering-notes/tree/main/skills/reasoning-strength-routing)
 
@@ -67,7 +67,7 @@ This package is an inspectable routing artifact for users of capable instruction
 | No live Kimi or provider-switching result in the initial evaluation | No such support claim | Documentation portability is not native-host or cross-provider execution proof. |
 | Package hashes, member/link checks and disclosure review | Integrity and closure of the reviewed public files | Static checks do not establish model adherence, security enforcement or routing quality. |
 
-In `0.23.4+public.1`, the only change to the six runtime files since `0.23.1+public.1` is the version marker. The package adds a fictional rollout example and tighter version checks. The behavioral results above come from earlier runs.
+Version `0.23.5+public.1` adds a [worked example of a combined interface](examples/standalone.md#one-interface-two-executors). It shows how to recommend a route when the same conversation can use a hosted editor or a separate local runner. The six runtime files retain the behavior of `0.23.4+public.1`. Only the version marker changed. The behavioral results above come from earlier runs.
 
 The public edition omits five private link targets and generalizes deployment paths and trace identifiers. It preserves the peer names, conditional rules and standalone fallback. Three runtime files carry projection notices. The other three match their source byte for byte.
 

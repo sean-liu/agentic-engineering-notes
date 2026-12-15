@@ -89,6 +89,31 @@ applies, recommend Review-S/v1 at high. If access to v2 is confirmed later,
 compare both versions using task evidence and total cost. A version number
 alone cannot establish a better result.
 
+## One interface, two executors
+
+A fictional client has replaced its separate question and task tabs with one
+conversation. In a new session, the selector shows Cedar at Quick or High
+and Elm at Deep. Selecting a level can also change the model. The hosted
+editor can read an uploaded patch. A connected local runner can test a
+working tree, but this session has no confirmed connection to it.
+
+**Request.** Review the patch for interactions between two modules, then run
+the repository tests. Prior evaluations on comparable patches support Cedar
+at High for the review. Quick missed interactions. Deep has no demonstrated
+advantage for this check.
+
+**Recommendation.** Use the combined conversation with Cedar at High for the
+review. Confirm the displayed pair after selection. Report which interactions
+you checked. For the test run, verify the local runner, checkout, revision and
+permission first. If the connection is unavailable, return the review and
+mark the tests pending. A stronger reasoning level cannot supply a checkout.
+
+**Change one fact.** If the local runner is verified and the test run is
+authorized, run the tests there and report the observed result separately.
+If High disappears instead, reassess the choices against the review requirement.
+A previous High run cannot establish current availability. Nothing about the
+new interface establishes how either step is billed.
+
 ## Record the result honestly
 
 Record host and model/control only when actually exposed or explicitly user-reported, labeling the basis. Preserve visible prior context or memory contamination, actual file reads, tool limits, raw first answers, deviations and unresolved cases. A shared chat is not eight independent experiments; a static script checking these documents does not execute these tests. Native installation, live-provider execution, measured quality and economic gains need separate evidence.
