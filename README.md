@@ -5,7 +5,7 @@ Public field notes from hands-on experiments with coding agents, reusable agent 
 ## Reusable skills
 
 - [Reasoning Strength Routing](skills/reasoning-strength-routing/README.md) — semantic version 0.23.5, public projection 1. A provider-neutral routing instruction package with offline examples, explicit evidence limits and package-integrity checks. Apache-2.0 applies only to its package directory; it does not relicense the articles or unrelated repository material.
-- [Practical Thinking / 实用思维](skills/practical-thinking/practical-thinking-0.1.0.zip) — 0.1.0 Limited Preview (ZIP). A text-based Agent Skill for everyday decisions, with English and Chinese guides and examples. CC BY 4.0 applies only to original material the creator has the right to license.
+- [Practical Thinking / 实用思维](skills/practical-thinking/README.md) — 0.1.0 Limited Preview. A text-based Agent Skill for everyday decisions, with English and Chinese guides and examples. CC BY 4.0 applies only to original material the creator has the right to license.
 
 ## Published notes
 
